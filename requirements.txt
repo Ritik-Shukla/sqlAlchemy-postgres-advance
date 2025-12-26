@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+azure-identity
+azure-keyvault-secrets
+pyodbc
+sqlalchemy
